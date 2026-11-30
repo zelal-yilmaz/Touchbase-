@@ -1,0 +1,1 @@
+{"name": "Follow-up Tracker", "short_name": "Follow-ups", "start_url": "./", "display": "standalone", "background_color": "#13171A", "theme_color": "#13171A", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}]}
